@@ -16,7 +16,7 @@ Students are expected to attend and participate in every class session. In the c
 
 Students who will miss a class session due to religious observance should submit a Religious Observance Notification Form no later than one week prior to the date of the holiday.
 
-# Late submissions
+## Late submissions
 
 Students with excused absences are still expected to complete and submit homework assignments on time. Homework assignments that are submitted late will receive 90% credit if submitted within 24 hours of the due date, 80% credit if submitted within 48 hours, 70% credit within 72 hours, and zero credit thereafter.
 
