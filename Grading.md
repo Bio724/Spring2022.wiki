@@ -1,0 +1,2 @@
+
+Grades will be based on in-class assignments and problem sets. Grades will be determined based on the sum of the total in-class and problem set scores, with an appropriate curve applied as necessary. 
