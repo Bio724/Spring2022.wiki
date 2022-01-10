@@ -20,6 +20,11 @@ Students who will miss a class session due to religious observance should submit
 
 Students with excused absences are still expected to complete and submit homework assignments on time. Homework assignments that are submitted late will receive 90% credit if submitted within 24 hours of the due date, 80% credit if submitted within 48 hours, 70% credit within 72 hours, and zero credit thereafter.
 
+## Homework and self-study
+
+Learning is not a passive activity.  Like learning a natural language, learning computing skills such as programming and data manipulation requires practice. A good rule of thumb is that you should expect to spend at least 1.5X - 2X the amount of class time each week on readings, homework, and self-study.  A key part of self-study is making yourself applying the concepts and tools you learn to new problems/situations, experimenting, etc.
+
+
 ## Academic Integrity
 
 All students are expected to adhere to, and have an obligation to act, in accordance with the Duke Community Standard. For more information about the community standard please refer to the documents available at: https://studentaffairs.duke.edu/conduct/about-us/ duke-community-standard. Strict adherence to the plagiarism policy described in the Community Standard will be observed. Any violations of the community standard will be referred to the undergraduate judicial board. Students are encouraged to study together and discuss the course material.
