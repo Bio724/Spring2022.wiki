@@ -1,2 +1,2 @@
 
-1. [File systems, terminals/shells, intro to Unix](./lecture-material/filesystems-terminals.md)
+1. [File systems, terminals/shells, intro to Unix](filesystems-terminals.md)
