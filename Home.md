@@ -19,3 +19,10 @@
 
 1. [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
 
+    * Homework:
+
+        * [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
+
+        * Assignment 01: 
+
+
