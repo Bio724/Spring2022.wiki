@@ -16,3 +16,6 @@
         * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- ignore the bits about how to launch a terminal.  Since you're accessing your Linux VM remotely via SSH you'll already be working at the terminal when you login.
 
         * [Introduction to the Linux Command Line](https://learnbyexample.gitbooks.io/linux-command-line/content/) -- Read and work through examples in the first seven chapters (up to an including "Shell").
+
+1. [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
+
