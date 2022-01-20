@@ -25,6 +25,6 @@
           - [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
           - [The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7) -- read "Chapter 1: An Awk Tutorial"
 
-        * Assignment 01: 
+        * [Assignment 01](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-unix-basics.md): Due 26 January 2022
 
 
