@@ -23,7 +23,7 @@
 
         * Readings:
           - [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
-          - [Read Chapter 1 of The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7)
+          - [The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7) -- read "Chapter 1: An Awk Tutorial"
 
         * Assignment 01: 
 
