@@ -28,3 +28,4 @@
         * [Assignment 01](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-unix-basics.md): Due 26 January 2022
 
 
+1. [Awk and Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk-bash/overview.md)
