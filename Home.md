@@ -35,5 +35,5 @@
         * Readings:
           - Work through the Bash scripting tutorial at https://www.shellscript.sh/
 
-        * [Assignment 02](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-awk-bash.md): Due 02 February 2022
+        * [Assignment 02](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-awk-bash.md): Due 09 February 2022
 
