@@ -7,6 +7,13 @@
 * [[Grading]]
 * [[Expectations and Policies]]
 
+## Recommended Reading
+
+* [[Computing]]
+* [[Data Sciences]]
+* [[Visualization]]
+* [[Biology]]
+
 ## Lecture Notes
 
 1. [Filesystems, terminals/shells, remote computing, introduction to Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/overview.md)
