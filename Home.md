@@ -49,6 +49,8 @@
     * Homework:
 
         * Install [R](https://cran.r-project.org/) and [RStudio](https://www.rstudio.com/products/rstudio/download/#download) on your computer
+        
+        * Read and work through the examples for Chaps 1-3 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
-        * Read Chaps 1, 2 and 4 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+        * Read and work through the examples for Chaps 1, 2 and 4 in [R for Data Science](https://r4ds.had.co.nz/index.html)
 
