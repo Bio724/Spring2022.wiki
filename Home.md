@@ -46,3 +46,9 @@
 
 1. [Bash scripting]()
 
+    * Homework:
+
+        * Install [R](https://cran.r-project.org/) and [RStudio](https://www.rstudio.com/products/rstudio/download/#download) on your computer
+
+        * Read Chaps 1, 2 and 4 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+
