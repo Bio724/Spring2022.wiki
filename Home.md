@@ -35,7 +35,7 @@
         * [Assignment 01](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-unix-basics.md): Due 26 January 2022
 
 
-1. [Awk and Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk-bash/overview.md)
+1. [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk-bash/overview.md)
 
     * Homework:
 
@@ -43,4 +43,6 @@
           - Work through the Bash scripting tutorial at https://www.shellscript.sh/
 
         * [Assignment 02](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-awk-bash.md): Due 09 February 2022
+
+1. [Bash scripting]()
 
