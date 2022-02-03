@@ -54,3 +54,6 @@
 
         * Read and work through the examples for Chaps 1, 2 and 4 in [R for Data Science](https://r4ds.had.co.nz/index.html)
 
+    * Question that came up in class
+
+      * [[In-class-questions-02-Feb]]
