@@ -16,10 +16,9 @@
 
 ## Lecture Notes (Reverse Order)
 
-5. [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
+-  [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
 
     * Homework
-
 
         * Read and work through the examples for Chaps 4-5 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
@@ -27,7 +26,8 @@
 
         * [Assignment 03](https://bio724.github.io/Bio724-web-pages/assignment-Rmarkdown.html): Due 16 Feb 2022
 
- 4. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
+
+- [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
 
     * Homework:
 
@@ -42,7 +42,7 @@
       * [[In-class-questions-02-Feb]]
 
 
-3. [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/overview.md)
+- [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/overview.md)
 
     * Homework:
 
@@ -52,7 +52,7 @@
         * [Assignment 02](https://bio724.github.io/Bio724-web-pages/assignment-awk-bash.html): Due 09 February 2022
 
 
-2. [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
+- [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
 
     * Homework:
 
@@ -66,7 +66,7 @@
 
 
 
-1. [Filesystems, terminals/shells, remote computing, introduction to Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/overview.md)
+- [Filesystems, terminals/shells, remote computing, introduction to Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/overview.md)
 
     * Homework:
 
