@@ -58,13 +58,14 @@
 
       * [[In-class-questions-02-Feb]]
 
-1. [Introduction to R]()
+1. [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
 
     * Homework
 
-        * 
 
         * Read and work through the examples for Chaps 4-5 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
         * Read and work through the examples for Chaps 9-12 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+
+        * [Assignment 03](https://bio724.github.io/Bio724-web-pages/assignment-Rmarkdown.html): Due 16 Feb 2022
 
