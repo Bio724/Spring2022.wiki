@@ -32,7 +32,7 @@
           - [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
           - [The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7) -- read "Chapter 1: An Awk Tutorial"
 
-        * [Assignment 01](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-unix-basics.md): Due 26 January 2022
+        * [Assignment 01](https://bio724.github.io/Bio724-web-pages/assignment-unix-basics.html): Due 26 January 2022
 
 
 1. [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/overview.md)
@@ -42,7 +42,7 @@
         * Readings:
           - Work through the Bash scripting tutorial at https://www.shellscript.sh/
 
-        * [Assignment 02](https://github.com/Bio724/Bio724-Assignments/blob/main/assignment-awk-bash.md): Due 09 February 2022
+        * [Assignment 02](https://bio724.github.io/Bio724-web-pages/assignment-awk-bash.html): Due 09 February 2022
 
 1. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
 
@@ -57,3 +57,14 @@
     * Question that came up in class
 
       * [[In-class-questions-02-Feb]]
+
+1. [Introduction to R]()
+
+    * Homework
+
+        * 
+
+        * Read and work through the examples for Chaps 4-5 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+
+        * Read and work through the examples for Chaps 9-12 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+
