@@ -14,37 +14,20 @@
 * [[Visualization]]
 * [[Biology]]
 
-## Lecture Notes
+## Lecture Notes (Reverse Order)
 
-1. [Filesystems, terminals/shells, remote computing, introduction to Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/overview.md)
+5. [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
 
-    * Homework:
-
-        * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- ignore the bits about how to launch a terminal.  Since you're accessing your Linux VM remotely via SSH you'll already be working at the terminal when you login.
-
-        * [Introduction to the Linux Command Line](https://learnbyexample.gitbooks.io/linux-command-line/content/) -- Read and work through examples in the first seven chapters (up to an including "Shell").
-
-1. [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
-
-    * Homework:
-
-        * Readings:
-          - [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
-          - [The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7) -- read "Chapter 1: An Awk Tutorial"
-
-        * [Assignment 01](https://bio724.github.io/Bio724-web-pages/assignment-unix-basics.html): Due 26 January 2022
+    * Homework
 
 
-1. [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/overview.md)
+        * Read and work through the examples for Chaps 4-5 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
-    * Homework:
+        * Read and work through the examples for Chaps 9-12 in [R for Data Science](https://r4ds.had.co.nz/index.html)
 
-        * Readings:
-          - Work through the Bash scripting tutorial at https://www.shellscript.sh/
+        * [Assignment 03](https://bio724.github.io/Bio724-web-pages/assignment-Rmarkdown.html): Due 16 Feb 2022
 
-        * [Assignment 02](https://bio724.github.io/Bio724-web-pages/assignment-awk-bash.html): Due 09 February 2022
-
-1. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
+4. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
 
     * Homework:
 
@@ -58,14 +41,35 @@
 
       * [[In-class-questions-02-Feb]]
 
-1. [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
 
-    * Homework
+3. [Awk scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-awk/overview.md)
+
+    * Homework:
+
+        * Readings:
+          - Work through the Bash scripting tutorial at https://www.shellscript.sh/
+
+        * [Assignment 02](https://bio724.github.io/Bio724-web-pages/assignment-awk-bash.html): Due 09 February 2022
 
 
-        * Read and work through the examples for Chaps 4-5 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+2. [Installing software and data wrangling in Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-unix/overview.md)
 
-        * Read and work through the examples for Chaps 9-12 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+    * Homework:
 
-        * [Assignment 03](https://bio724.github.io/Bio724-web-pages/assignment-Rmarkdown.html): Due 16 Feb 2022
+        * Readings:
+          - [Regular expressions in grep](https://linuxize.com/post/regular-expressions-in-grep/)
+          - [The Awk Programming Language](https://archive.org/details/pdfy-MgN0H1joIoDVoIC7) -- read "Chapter 1: An Awk Tutorial"
 
+        * [Assignment 01](https://bio724.github.io/Bio724-web-pages/assignment-unix-basics.html): Due 26 January 2022
+
+
+
+
+
+1. [Filesystems, terminals/shells, remote computing, introduction to Unix](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-filesystems-terminals-unix/overview.md)
+
+    * Homework:
+
+        * [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners) -- ignore the bits about how to launch a terminal.  Since you're accessing your Linux VM remotely via SSH you'll already be working at the terminal when you login.
+
+        * [Introduction to the Linux Command Line](https://learnbyexample.gitbooks.io/linux-command-line/content/) -- Read and work through examples in the first seven chapters (up to an including "Shell").
