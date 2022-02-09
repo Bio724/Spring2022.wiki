@@ -27,7 +27,7 @@
 
         * [Assignment 03](https://bio724.github.io/Bio724-web-pages/assignment-Rmarkdown.html): Due 16 Feb 2022
 
-4. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
+ 4. [Bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
 
     * Homework:
 
