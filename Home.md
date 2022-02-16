@@ -18,6 +18,16 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+- [ggplot and dplyr](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-ggplot-dplyr/overview.md)
+
+    * Homework
+
+        * Read and work through the examples for Chaps 6-8 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+
+        * Read and work through the examples for Chaps 12 and 28 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+
+        * [Assignment 04](https://bio724.github.io/Bio724-web-pages/assignment-ggplot-dplyr.html): Due 02 Mar 2022
+
 -  [Introduction to R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-R/overview.md)
 
     * Homework
