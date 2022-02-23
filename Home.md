@@ -18,6 +18,13 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+- [Data wrangling in R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-R/overview.md)
+
+    * Homework:
+
+        * Read and work through the examples for Chaps 19, 22 and 23 in [R for Data Science](https://r4ds.had.co.nz/index.html)
+
+
 - [ggplot and dplyr](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-ggplot-dplyr/overview.md)
 
     * Homework
