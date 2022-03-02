@@ -25,6 +25,8 @@
 
         * Read and work through examples in "Chap 11: Linear Regression Models I" of the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/linear-regression-models-i.html)
 
+        * [Assignment 05](https://bio724.github.io/Bio724-web-pages/assignment-vector-stats.html): Due 16 Mar 2022
+
 
 - [Data wrangling in R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-R/overview.md)
 
