@@ -18,6 +18,14 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+
+- [Writing Functions in R and Introduction to the Geometry of Vectors](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-functions-and-vector-math-R/overview.md)
+
+    * Homework
+
+        * Read and work through examples in "Chap 11: Linear Regression Models I" of the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/linear-regression-models-i.html)
+
+
 - [Data wrangling in R](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-data-wrangling-R/overview.md)
 
     * Homework:
