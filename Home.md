@@ -18,6 +18,10 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+- [Hierarchical and K-means Clustering](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-clustering/overview.md)
+
+    * No in class session, see link above for materials for self-study 
+
 
 - [Writing Functions in R and Introduction to the Geometry of Vectors](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-functions-and-vector-math-R/overview.md)
 
