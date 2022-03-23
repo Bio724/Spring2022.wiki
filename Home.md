@@ -18,6 +18,26 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+- [Introduction to Python I](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/overview.md)
+
+    * Homework
+
+        * [Assignment 06](https://bio724.github.io/Bio724-web-pages/assignment-intro-python.html): Due 06 Apr 2022
+
+
+        * Background reading [Think Python](https://greenteapress.com/thinkpython2/html/index.html):
+            - [Chapter 1: The way of the program](https://greenteapress.com/thinkpython2/html/thinkpython2002.html)
+            - [Chapter 2: Variables, expressions, and statements](https://greenteapress.com/thinkpython2/html/thinkpython2003.html)
+            - [Chapter 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html)
+            - [Chapter 5: Conditionals and Recursions](https://greenteapress.com/thinkpython2/html/thinkpython2006.html)        
+            - [Chapter 6: Fruitful Functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html)
+            - [Chapter 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
+            - [Chapter 8: Strings](https://greenteapress.com/thinkpython2/html/thinkpython2009.html)
+            - [Chapter 10: Lists](https://greenteapress.com/thinkpython2/html/thinkpython2011.html)]
+            - [Chapter 11: Dictionaries](https://greenteapress.com/thinkpython2/html/thinkpython2012.html)
+            - [Chapter 12: Tuples](https://greenteapress.com/thinkpython2/html/thinkpython2013.html)                        
+
+
 - [Hierarchical and K-means Clustering](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-clustering/overview.md)
 
     * No in class session, see link above for materials for self-study 
