@@ -18,7 +18,31 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
-- [Introduction to Python I](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/overview.md)
+- [Introduction to the Python Scientific Computing Ecosystem](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-scientific-ecosystem/overview.md)
+
+    * Homework
+
+        - Work through the [Pandas Getting Started Tutorials](https://pandas.pydata.org/pandas-docs/stable/getting_started/intro_tutorials/index.html)
+
+        - Work through [Numpy Quickstart](https://numpy.org/doc/stable/user/quickstart.html) and [Numpy: The absolute basics for beginners](https://numpy.org/doc/stable/user/absolute_beginners.html)
+
+        - Work through the [Matplotlib: Basic Usage](https://matplotlib.org/stable/tutorials/introductory/usage.html) and [Matplotlib: Pyplot tutorial](https://matplotlib.org/stable/tutorials/introductory/pyplot.html)
+
+        - Spend some time browsing examples in the documentation for other scientific Python libraries to get a sense of the diversity of the types of tools you might find useful for your own research:
+            - [SciPy](https://scipy.org/)
+            - [Seaborn](https://seaborn.pydata.org/)
+            - [Statsmodels](https://www.statsmodels.org/v0.10.1/)
+            - [Scikit-learn](https://scikit-learn.org/stable/index.html)
+            - [Scikit-image](https://scikit-image.org/)
+            - [Biopython](https://biopython.org/)
+            - [ETE Toolkit](http://etetoolkit.org/)
+            - [NetworkX](https://networkx.org/)
+            - [PyMol](https://pymol.org)
+            - [Qime2](https://qiime2.org/)
+
+
+
+- [Introduction to Python](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-1/overview.md)
 
     * Homework
 
