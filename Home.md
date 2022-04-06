@@ -18,6 +18,17 @@
 
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
+
+- [Simulation in Python](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-in-python/overview.md)
+
+    * Homework
+
+        - Wang RS, Saadatpour A, Albert R. "Boolean modeling in systems biology: an overview of methodology and applications". Phys Biol. 2012 Oct;9(5):055001. PubMed PMID: 23011283
+
+        - Orlando DA, Lin CY, Bernard A, Wang JY, Socolar JE, Iversen ES, Hartemink AJ, Haase SB. Global control of cell-cycle transcription by coupled CDK and network oscillators. Nature. 2008 Jun 12;453(7197):944-7. doi: 10.1038/nature06955. Epub 2008 May 7. PubMed PMID: 18463633; PubMed Central PMCID: PMC2736871.
+
+
+
 - [Introduction to the Python Scientific Computing Ecosystem](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-intro-python-scientific-ecosystem/overview.md)
 
     * Homework
