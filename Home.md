@@ -19,7 +19,7 @@
 **NOTE**: These are presented in reverse chronological order, with the most recent links to notes, readings, and assignments at the head of the list.
 
 
-- [Simulation in Python](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-in-python/overview.md)
+- [Simulation in Python](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/overview.md)
 
     * Homework
 
