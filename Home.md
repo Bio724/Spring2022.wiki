@@ -27,7 +27,7 @@
 
         - Orlando DA, Lin CY, Bernard A, Wang JY, Socolar JE, Iversen ES, Hartemink AJ, Haase SB. Global control of cell-cycle transcription by coupled CDK and network oscillators. Nature. 2008 Jun 12;453(7197):944-7. doi: 10.1038/nature06955. Epub 2008 May 7. PubMed PMID: 18463633; PubMed Central PMCID: PMC2736871.
 
-        - [Assignment 07](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/assignment-boolean-networks.ipynb)
+        - [Assignment 07](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-simulation-python/assignment-boolean-networks.ipynb): Due 20 April 2022
 
 
 
